@@ -43,7 +43,7 @@ The dataset contains information including:
 
 Additional fields such as **Day** and **Day Time** were used to make the analysis easier and support the dashboard's filtering and visualizations.
 
-![ Brew Coffee Shop Dataset](images/Brewcoffeeshopdataset.png) 
+![ Brew Coffee Shop Dataset](Brewcoffeeshopdataset.png) 
 
 ---
 
