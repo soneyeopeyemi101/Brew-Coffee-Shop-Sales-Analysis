@@ -189,7 +189,7 @@ Contains the PivotTables, calculations and supporting analysis used to generate 
 **3. Dashboard**
 Contains the final interactive dashboard, charts and slicers.
 
-[⬇️ Click here to Download the Coffee Shop Dataset](https://github.com/soneyeopeyemi101/Brew-Coffee-Shop-Sales-Analysis/raw/mainBrew-Coffee-Shop-Analysis.xlsx)
+[⬇️ Click here to Download the Coffee Shop Dataset](https://github.com/soneyeopeyemi101/Brew-Coffee-Shop-Sales-Analysis/raw/main/Brew-Coffee-Shop-Analysis.xlsx)
 
 ---
 
