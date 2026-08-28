@@ -1,14 +1,36 @@
 # ☕ Coffee Shop Sales Analysis — Excel Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 
 This project analyzes **149,116 coffee shop transactions** using Microsoft Excel to uncover sales trends, customer purchasing patterns, product performance, and store-level performance.
 
 The goal was to transform raw transaction data into meaningful business insights and present the results through an **interactive Excel dashboard** that allows users to explore the data using slicers and visualizations.
 
 ---
+##  Tools & Skills Used
 
-## 🎯 Business Questions
+- **Tool:**
+
+      Microsoft Excel
+
+      Power Query
+
+**Skills demonstrated:**
+
+* Data Cleaning & Preparation
+* Data Analysis
+* PivotTables
+* PivotCharts
+* Excel Formulas
+* Slicers
+* Dashboard Development
+* Data Visualization
+* Business Intelligence
+* Insight Generation
+
+---
+
+##  Business Questions
 
 The analysis was designed to answer key business questions such as:
 
@@ -22,7 +44,7 @@ The analysis was designed to answer key business questions such as:
 
 ---
 
-## 🧹 Data Preparation
+##  Data Preparation
 
 The first stage involved preparing the transaction data for analysis.
 
@@ -43,11 +65,11 @@ The dataset contains information including:
 
 Additional fields such as **Day** and **Day Time** were used to make the analysis easier and support the dashboard's filtering and visualizations.
 
-![ Brew Coffee Shop Dataset](Brewcoffeeshopdataset.png) 
+![Brew Coffee Shop Dataset](coffeshopdataset.png)
 
 ---
 
-## 📊 Data Analysis & PivotTables
+##  Data Analysis & PivotTables
 
 After preparing the dataset, I created PivotTables to analyze sales performance across different dimensions, including:
 
@@ -63,17 +85,17 @@ The PivotTables served as the foundation for the dashboard and helped identify t
 
 ---
 
-## 📈 Key Findings
+##  Key Findings
 
-### 💰 Overall Performance
+###  Overall Performance
 
 The coffee shop generated approximately **$698,826 in total sales** from **149,116 transactions**, with a total transaction quantity of **214,473 units**.
 
-### ☕ Product Category Performance
+###  Product Category Performance
 
 **Coffee** was the highest-performing product category, generating approximately **$269,952.45** in sales.
 
-It was followed by:
+Then followed by:
 
 * Tea — **$196,405.95**
 * Bakery — **$82,315.64**
@@ -82,7 +104,7 @@ It was followed by:
 
 This shows that coffee and tea products were major contributors to overall revenue.
 
-### 📍 Store Performance
+###  Store Performance
 
 Among the three store locations:
 
@@ -92,7 +114,7 @@ Among the three store locations:
 
 **Hell's Kitchen** recorded the highest sales performance, although the difference between the three locations was relatively small.
 
-### 📅 Weekly Performance
+###  Weekly Performance
 
 Sales volume varied across the days of the week.
 
@@ -101,11 +123,8 @@ Sales volume varied across the days of the week.
 * **Friday:** 31,207 units
 * **Saturday:** 29,614 units — lowest
 
-This suggests that customer activity was relatively consistent throughout the week, with Monday recording the highest transaction quantity in the analysis.
 
-### 🕐 Time-of-Day Performance
-
-The analysis also grouped transactions into different time periods.
+###  Time-of-Day Performance
 
 **Morning** recorded the highest transaction quantity at approximately **117,632 units**, followed by:
 
@@ -114,26 +133,15 @@ The analysis also grouped transactions into different time periods.
 
 This indicates that the morning period represents a particularly important sales window for the coffee shop.
 
-### 📆 Monthly Sales Trend
+###  Monthly Sales Trend
 
 Monthly sales showed a strong upward trend toward the end of the period:
 
-* January — $81,691.24
-* February — $76,145.19
-* March — $98,834.68
-* April — $118,941.08
-* May — $156,727.76
-* **June — $166,485.88**
-
 **June was the strongest month**, while February recorded the lowest sales.
-
-📸 **DASHBOARD SCREENSHOT — INSERT HERE**
-
-*Recommended screenshot: Insert a full screenshot of the completed dashboard here, showing the KPIs, charts and slicers. This is the most important visual in the README.*
 
 ---
 
-## 📊 Interactive Dashboard
+##  Interactive Dashboard
 
 The final stage of the project was the development of an interactive Excel dashboard.
 
@@ -150,31 +158,11 @@ The dashboard provides a quick way to monitor:
 * Daily Performance
 * Time-of-Day Performance
 
-The interactive elements make it possible to filter the analysis and quickly identify patterns across different areas of the business.
+![Brew Coffee Shop Dashboard](Coffeeshopdashboard.png)
 
 ---
 
-## 🛠️ Tools & Skills Used
-
-**Tool:** Microsoft Excel
-
-**Skills demonstrated:**
-
-* Data Cleaning & Preparation
-* Data Analysis
-* PivotTables
-* PivotCharts
-* Excel Formulas
-* Data Aggregation
-* Slicers
-* Dashboard Development
-* Data Visualization
-* Business Intelligence
-* Insight Generation
-
----
-
-## 💡 Business Insights
+##  Business Insights
 
 The analysis highlights several useful business insights:
 
@@ -184,7 +172,7 @@ The analysis highlights several useful business insights:
 4. **Sales increased considerably from March through June**, with June achieving the strongest monthly performance.
 5. **Weekly transaction volumes were relatively consistent**, although Monday performed slightly better while Saturday recorded the lowest volume.
 
-These insights could help management make better decisions around inventory planning, staffing, promotions and sales strategies.
+These insights will help management make better decisions around inventory planning, staffing, promotions and sales strategies.
 
 ---
 
@@ -192,7 +180,7 @@ These insights could help management make better decisions around inventory plan
 
 The Excel workbook is organized into three main sections:
 
-**1. Transactions**
+**1. Transactions Dataset**
 Contains the cleaned and structured transaction dataset.
 
 **2. Pivot Sheet**
@@ -200,6 +188,8 @@ Contains the PivotTables, calculations and supporting analysis used to generate 
 
 **3. Dashboard**
 Contains the final interactive dashboard, charts and slicers.
+
+[⬇️ Click here to Download the Coffee Shop Dataset](https://github.com/soneyeopeyemi101/Brew-Coffee-Shop-Sales-Analysis/raw/mainBrew-Coffee-Shop-Analysis.xlsx)
 
 ---
 
@@ -209,3 +199,8 @@ This project demonstrates my ability to take a raw business dataset, prepare and
 
 It showcases practical **Excel data analytics and business intelligence skills**, with a focus on turning data into insights that can support business decision-making.
 
+### 👤 Author
+
+**Opeyemi**
+
+Data Analyst | Excel | SQL | Power BI
