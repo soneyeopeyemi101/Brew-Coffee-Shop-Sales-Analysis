@@ -192,7 +192,7 @@ Contains the final interactive dashboard, charts and slicers.
 
 ### Project Download
 
-[⬇️ Click here to Download the Coffee Shop Dataset](https://github.com/soneyeopeyemi101/Brew-Coffee-Shop-Sales-Analysis/raw/main/Brew-Coffee-Shop-Analysis.xlsx)
+[⬇️ Click here to Download the Coffee Shop Dataset and Project](https://github.com/soneyeopeyemi101/Brew-Coffee-Shop-Sales-Analysis/raw/main/Brew-Coffee-Shop-Analysis.xlsx)
 
 ---
 
